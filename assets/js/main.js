@@ -383,6 +383,7 @@
       </div></div>`;
     modal.showModal();
     $('#classModalBody').scrollTop = 0;
+    window.satoTrack?.('class_view', { class_title: c.title, class_category: c.category, class_status: st === '中止' ? '中止' : st ? 'おわった授業' : 'これからの授業', teacher_name: t ? t.name : '' });
   }
   modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('[data-close]')) modal.close(); });
   modal.addEventListener('close', () => { $('#classModalBody').innerHTML = ''; });
