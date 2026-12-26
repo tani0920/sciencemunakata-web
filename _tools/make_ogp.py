@@ -7,8 +7,8 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMG = os.path.join(HERE, '..', 'assets', 'img')
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(IMG, 'ogp.jpg')
-FB = os.path.expanduser('~/Library/Fonts/FOT-GMaruGoPro-B.otf')
-FM = os.path.expanduser('~/Library/Fonts/FOT-GMaruGoPro-M.otf')
+FB = os.path.expanduser('~/Library/Fonts/MorisawaFonts/AP-OTF-ShinMGoPr6N-DeBold.otf')
+FM = os.path.expanduser('~/Library/Fonts/MorisawaFonts/AP-OTF-ShinMGoPr6N-Regular.otf')
 INK, INK2, PINK, BLUE = (38, 49, 77), (86, 96, 122), (230, 51, 111), (59, 111, 193)
 W, H = 1200, 630
 

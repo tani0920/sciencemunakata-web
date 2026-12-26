@@ -105,7 +105,7 @@ SNS：`site.json` の `sns`。URLが空のものは表示しない（TikTokを�
 ## SEO・OGP
 - トップの `<head>` には、description、keywords、OGP（SNSでシェアしたときの表示）、構造化データ（JSON-LD）を入れている。
 - 下のページの `<head>` は、`_tools/build_pages.py` がページごとの説明文で作る。
-- OGP画像は `assets/img/ogp.jpg`（1200×630）。作り直すときは `python3 _tools/make_ogp.py` を実行する。フォントはMacに入っているG丸ゴを使う。
+- OGP画像は `assets/img/ogp.jpg`（1200×630）。作り直すときは `python3 _tools/make_ogp.py` を実行する。フォントはモリサワの新丸ゴ（Morisawa Fonts）を使う。
 - 「里山ラボって？」の吹き出しは、形だけを左右反転したもの（文字はそのまま）。`python3 _tools/flip_bubble.py` で作る。
 - 公開したあと、Facebookのシェアデバッガーなどで表示を確かめる。
 - 授業の詳細の「授業のようす」には `shots`（動画から切り出した写真を3枚以上）を出す。`shots` がない授業は、これまでの `photo` / `gallery` を出す。
